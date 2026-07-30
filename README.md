@@ -1,6 +1,6 @@
 # greet-cli
 
-A tiny PowerShell greeting utility. This is a smaple project for practicing
+A tiny PowerShell greeting utility. This is a sample project for practicing
 the GitHub pull request workflow.
 
 ## Usage
@@ -11,3 +11,12 @@ Get-Greeting -Name "World"
 ```
 
 This will print `Hello, World!` to the console.
+
+## Testing
+
+Run the test script with:
+
+```powershell
+.\tests\Greet.Tests.ps1
+```
+
